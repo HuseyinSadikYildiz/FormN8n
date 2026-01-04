@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page">
+  <form class="form">
+
+    <div class="row two">
+      <div class="input-wrap">
+        <input type="text" data-placeholder="Ad">
+        <div class="fake-placeholder"></div>
+        <div class="error"></div>
+      </div>
+
+      <div class="input-wrap">
+        <input type="text" data-placeholder="Soyad">
+        <div class="fake-placeholder"></div>
+        <div class="error"></div>
+      </div>
+    </div>
+
+    <div class="row one">
+      <div class="input-wrap">
+        <input type="email" data-placeholder="Email">
+        <div class="fake-placeholder"></div>
+        <div class="error"></div>
+      </div>
+    </div>
+
+    <div class="row title">
+      <span style="font-size:17px;font-weight:bold;">Ürünler:</span>
+    </div>
+    <div class="products-error"></div>
+
+    <div class="row product">
+      <input type="text" value="Patates:" disabled>
+      <div class="input-wrap">
+        <input type="number" min="0" data-placeholder="max 10kg">
+        <div class="fake-placeholder"></div>
+      </div>
+    </div>
+
+    <div class="row product">
+      <input type="text" value="Domates:" disabled>
+      <div class="input-wrap">
+        <input type="number" min="0" data-placeholder="max 10kg">
+        <div class="fake-placeholder"></div>
+      </div>
+    </div>
+
+    <div class="row product">
+      <input type="text" value="Soğan:" disabled>
+      <div class="input-wrap">
+        <input type="number" min="0" data-placeholder="max 10kg">
+        <div class="fake-placeholder"></div>
+      </div>
+    </div>
+
+    <div class="row one">
+      <button type="submit">Gönder</button>
+    </div>
+
+  </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ffffff 0%, #ff4d4d 100%);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.form {
+  max-width: 450px;
+  width: 100%;
+  padding: 24px;
+  background: #fff;
+  border-radius: 12px;
+  border: 2px solid #000;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.row {
+  display: flex;
+  gap: 6px;
+}
+
+.row.two .input-wrap {
+  flex: 1;
+}
+
+.row.one .input-wrap,
+.row.one button {
+  width: 100%;
+}
+
+.row.product input[type="text"][disabled] {
+  background: #fff;
+  border: none;
+  font-weight: bold;
+  color: #b30000;
+  margin: 7px;
+}
+
+/* INPUT */
+input, button {
+  height: 44px;
+  border: 2px solid #000;
+  border-radius: 8px;
+  padding: 0 12px;
+  font-size: 14px;
+}
+
+.row.product input[type="number"] {
+  border: 2px solid #000;
+}
+
+button {
+  background: #ff4d4d;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #b30000;
+  transform: translateY(-2px);
+}
+
+/* FAKE PLACEHOLDER */
+.input-wrap {
+  position: relative;
+  width: 100%;
+}
+
+.fake-placeholder {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-112%); /* ⬅️ biraz yukarı */
+  display: flex;
+  gap: 1px;
+  pointer-events: none;
+  color: #777;
+  font-size: 14px;
+  line-height: 1;
+}
+
+.fake-placeholder span {
+  display: inline-block;
+  transition: transform 0.35s ease, opacity 0.35s ease;
+}
+
+.input-wrap.active .fake-placeholder span {
+  transform: translateY(-18px);
+  opacity: 0;
+}
+
+/* ERROR */
+.error,
+.products-error {
+  font-size: 12px;
+  color: #b30000;
+  min-height: 14px;
+  margin-top: 4px;
+}
